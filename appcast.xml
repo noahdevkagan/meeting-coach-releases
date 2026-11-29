@@ -3,20 +3,22 @@
     <channel>
         <title>MeetMouse</title>
         <item>
-            <title>0.38.0</title>
-            <pubDate>Thu, 26 Nov 2026 16:11:03 +0000</pubDate>
-            <sparkle:version>0.38.0</sparkle:version>
-            <sparkle:shortVersionString>0.38.0</sparkle:shortVersionString>
+            <title>0.39.0</title>
+            <pubDate>Sun, 29 Nov 2026 20:36:56 +0000</pubDate>
+            <sparkle:version>0.39.0</sparkle:version>
+            <sparkle:shortVersionString>0.39.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h2>MeetMouse 0.38.0</h2>
+            <description><![CDATA[<h2>MeetMouse 0.39.0</h2>
 <ul>
-  <li>Teams: one private page for your team's meeting notes. One person buys a team license ($40 once, unlimited seats, at meetmouse.com/team), creates the team in Settings → Team, and clicks "Invite people…". Joining unlocks MeetMouse on each teammate's Mac.</li>
-  <li>On a team, the notes for your new meetings (summary, topics, next steps) go to the team page on their own. Turn that off in Settings → Team, take any meeting off the page from its "Shared with team" menu, or add an older one with "Share with team". Transcripts and coaching stay on your Mac, and notes are encrypted before they leave it.</li>
-  <li>Import from Fireflies: paste your Fireflies API key in Settings and MeetMouse brings your Fireflies meetings (notes and transcripts) over as regular meetings. The key is used once and not saved.</li>
+  <li>Who said what, checked again after the call: when a meeting ends, MeetMouse goes over the whole recording once more to tell the voices apart, then fixes the saved transcript and writes the notes from that. On our test meetings with four people, lines given to the wrong person dropped from about 4 in 10 to about 1 in 10. Names you gave during the call are kept, the audio is deleted as soon as the check is done, and notes can take a little longer to appear. Turn it off in Settings → General → Speaker names.</li>
+  <li>Speakers are also told apart better during the call.</li>
+  <li>"Automatically take speaker-name screenshots" now names people by itself: when a name is seen twice on the highlighted speaker while that voice is talking, it is applied without asking (a one-on-one guess from the participant list is still only suggested). Snapshots continue every 30 seconds while someone is still unnamed, instead of stopping after the first minute and a half. Click a name in the transcript to change it.</li>
+  <li>AI notes no longer go missing: starting your next meeting while the previous one's notes are still being written keeps them, and if the AI fails once (busy, usage limit, no connection) MeetMouse retries on its own instead of leaving the basic recap.</li>
+  <li>Teams: keep a meeting private. A Private switch on a meeting in progress keeps its notes off the team page, and finished notes now wait 10 minutes before they are shared, with "Keep private" and "Share now" on the meeting. A private meeting can still be shared later.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/noahdevkagan/meeting-coach-releases/releases/download/v0.38.0/MeetMouse-0.38.0.dmg" length="56276404" type="application/octet-stream" sparkle:edSignature="dZUMWgMZoG5hM5naVInr2cZlESzYGmyxiF8MKu7Ov0206kutzUR0sq9thFb5CIuq3dFXjAc+c02rfUAPXrSMDw=="/>
+            <enclosure url="https://github.com/noahdevkagan/meeting-coach-releases/releases/download/v0.39.0/MeetMouse-0.39.0.dmg" length="56419163" type="application/octet-stream" sparkle:edSignature="Icr8LWetCYFx9e9TmHffAKUrcKg/6shfi8Cvb5aKW2J2Kv6tgi5E9tSUYQXX8/B3g5QLu4hgXkDiBwai9erlDQ=="/>
         </item>
     </channel>
 </rss>
