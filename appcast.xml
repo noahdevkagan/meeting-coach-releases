@@ -3,22 +3,23 @@
     <channel>
         <title>MeetMouse</title>
         <item>
-            <title>0.39.0</title>
-            <pubDate>Sun, 29 Nov 2026 20:36:56 +0000</pubDate>
-            <sparkle:version>0.39.0</sparkle:version>
-            <sparkle:shortVersionString>0.39.0</sparkle:shortVersionString>
+            <title>0.40.0</title>
+            <pubDate>Mon, 07 Dec 2026 23:23:14 +0000</pubDate>
+            <sparkle:version>0.40.0</sparkle:version>
+            <sparkle:shortVersionString>0.40.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h2>MeetMouse 0.39.0</h2>
+            <description><![CDATA[<h2>MeetMouse 0.40.0</h2>
 <ul>
-  <li>Who said what, checked again after the call: when a meeting ends, MeetMouse goes over the whole recording once more to tell the voices apart, then fixes the saved transcript and writes the notes from that. On our test meetings with four people, lines given to the wrong person dropped from about 4 in 10 to about 1 in 10. Names you gave during the call are kept, the audio is deleted as soon as the check is done, and notes can take a little longer to appear. Turn it off in Settings → General → Speaker names.</li>
-  <li>Speakers are also told apart better during the call.</li>
-  <li>"Automatically take speaker-name screenshots" now names people by itself: when a name is seen twice on the highlighted speaker while that voice is talking, it is applied without asking (a one-on-one guess from the participant list is still only suggested). Snapshots continue every 30 seconds while someone is still unnamed, instead of stopping after the first minute and a half. Click a name in the transcript to change it.</li>
-  <li>AI notes no longer go missing: starting your next meeting while the previous one's notes are still being written keeps them, and if the AI fails once (busy, usage limit, no connection) MeetMouse retries on its own instead of leaving the basic recap.</li>
-  <li>Teams: keep a meeting private. A Private switch on a meeting in progress keeps its notes off the team page, and finished notes now wait 10 minutes before they are shared, with "Keep private" and "Share now" on the meeting. A private meeting can still be shared later.</li>
+  <li>Calls on your Mac's speakers: MeetMouse now keeps the other side's voice out of your microphone before it transcribes, instead of trying to spot the copied words afterwards. Fewer of their sentences show up under "You", and your own words are no longer transcribed out of two voices at once. If both of you talk at the same moment with the speakers turned up, some of your words in that moment can be missed. Headphones are unaffected.</li>
+  <li>When a meeting ends, the transcript is checked once more for lines under "You" that repeat what the other side was saying at that moment, and those are removed before it is saved and before the notes are written.</li>
+  <li>Transcript lines stay in time order, a line is no longer handed to the next speaker halfway through a sentence, and a sentence that a short "yeah" had split in two reads as one line again.</li>
+  <li>Long stretches of speech are transcribed in pieces that end at a pause, which should mean fewer scrambled words in long answers.</li>
+  <li>Teams fix: the boxes for the team name and the invite link were invisible until you typed in them, so Create team and Join looked switched off. Teams now has its own tab in Settings, every box shows where to type, and Create team tells you what is missing. After a team code is accepted, MeetMouse tells you where to create the team and Settings opens on the Team tab.</li>
+  <li>The team page explains what to do when "Open in MeetMouse" does nothing (MeetMouse missing or out of date).</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/noahdevkagan/meeting-coach-releases/releases/download/v0.39.0/MeetMouse-0.39.0.dmg" length="56419163" type="application/octet-stream" sparkle:edSignature="Icr8LWetCYFx9e9TmHffAKUrcKg/6shfi8Cvb5aKW2J2Kv6tgi5E9tSUYQXX8/B3g5QLu4hgXkDiBwai9erlDQ=="/>
+            <enclosure url="https://github.com/noahdevkagan/meeting-coach-releases/releases/download/v0.40.0/MeetMouse-0.40.0.dmg" length="57381397" type="application/octet-stream" sparkle:edSignature="0V9Bc6wsFH7aI2c28uLXE8hEaX1Ol438Sz5Af9SqD+MGGeA29drklqTKT3S7kZLRX0QNVrD4X47YT80ZCJaECA=="/>
         </item>
     </channel>
 </rss>
